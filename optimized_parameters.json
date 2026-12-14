@@ -9,12 +9,12 @@
         "ocean_window": 120,
         "price_window": 120,
         "optimal_lag": 30,
-        "max_correlation": -0.9987076630911709
+        "max_correlation": -0.998692780845456
     },
     "test_3": {
         "ocean_window": 120,
         "price_window": 120,
         "optimal_lag": 40,
-        "max_correlation": -0.405464697380531
+        "max_correlation": -0.4076334968405412
     }
 }
